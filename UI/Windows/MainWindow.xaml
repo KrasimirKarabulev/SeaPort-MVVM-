@@ -1,0 +1,20 @@
+﻿<Window x:Class="UI.Components.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:components="clr-namespace:UI.Components"
+        Title="Seaport Management" Height="450" Width="800" WindowStartupLocation="CenterScreen">
+
+    <DockPanel>
+        <StackPanel DockPanel.Dock="Left" Width="150" Background="#DDD">
+            <Button Content="Users" Margin="5" Click="ShowUsers"/>
+            <Button Content="Ships" Margin="5" Click="ShowShips"/>
+            <Button Content="Employees" Margin="5" Click="ShowEmployees"/>
+            <Button Content="Slots" Margin="5" Click="ShowSlots"/>
+            <Button Content="View Logs" Margin ="5" Click="ViewLogs_Click" />
+
+        </StackPanel>
+
+        <ContentControl x:Name="contentArea" Margin="10"/>
+    </DockPanel>
+    
+</Window>

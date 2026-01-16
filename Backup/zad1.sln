@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zad1", "zad1\zad1.csproj", "{D1012C2D-C920-483B-812E-CEB01CE1E1BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zad1Extended", "zad1Extended\zad1Extended.csproj", "{50D8247A-7CD2-4429-97F4-475706F8DE49}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D1012C2D-C920-483B-812E-CEB01CE1E1BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1012C2D-C920-483B-812E-CEB01CE1E1BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1012C2D-C920-483B-812E-CEB01CE1E1BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1012C2D-C920-483B-812E-CEB01CE1E1BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50D8247A-7CD2-4429-97F4-475706F8DE49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50D8247A-7CD2-4429-97F4-475706F8DE49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50D8247A-7CD2-4429-97F4-475706F8DE49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50D8247A-7CD2-4429-97F4-475706F8DE49}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
